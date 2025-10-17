@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Record Management</title>
+
+    <style>
+        body{
+            font-family: 'Courier New', Courier, monospace;
+            margin: 20px;
+            line-height: 1.6;
+            border: 1px;
+            border-radius: 3px;
+            text-align: center;
+        }
+        .error{
+            color: red;
+            font-style: italic;
+        }
+    </style>
+    
+</head>
+<body>
+
+    <header>
+        <h2>Student Record Portal</h2>
+    </header>
+
+    <form id="studrecord">
+        Student ID:<input type="text" id="stdid"><br><br>
+        Student Name:<input type="text" id="stdname"><br><br>
+        Student Age:<input type="text" id="stdage"><br><br>
+        <button>SUBMIT STUDENT RECORD</button>
+    </form>
+
+    <!--To display student records and display the error message-->
+    <h2>student Records</h2>
+    <div id="error" class="error"></div>
+    <!--ul is used to diaplay appended student list-->
+    <ol id="studentList"></ol>
+
+    <script src="lab3a.js"></script>
+    <footer>
+        <p>&copy; 2025 E-commerce store. All rights reserved</p></p>
+    </footer>
+</body>
+</html>
